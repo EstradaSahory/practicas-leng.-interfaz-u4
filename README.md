@@ -19,9 +19,10 @@ El objetivo de esta unidad es comprender la interacción entre el software y el 
 
 | Práctica | Tema | Descripción |
 |---|---|---|
-| [Práctica 1](Practica%201%20U4/) | Detección de unidades de almacenamiento | Identificación de las unidades disponibles mediante la API de Windows y operaciones de bits. |
-| [Práctica 2](Practica%202%20U4/) | Movimiento del cursor y cambio de color | Control de la posición del cursor y modificación de los colores de la consola. |
+| [Práctica 1](practica%201%20U4/) | Detección de unidades de almacenamiento | Identificación de las unidades disponibles mediante la API de Windows y operaciones de bits. |
+| [Práctica 2](Prcatica%202%20U4/) | Movimiento del cursor y cambio de color | Control de la posición del cursor y modificación de los colores de la consola. |
 | [Práctica 3](Practica%203%20U4/) | Programación híbrida | Integración del lenguaje C y ensamblador para realizar operaciones aritméticas. |
+
 
 ## Herramientas utilizadas
 
