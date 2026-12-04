@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Prcatica 2 U4/Prcatica 2 U4.vcxproj" />
+</Solution>
